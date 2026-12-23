@@ -27,7 +27,8 @@
 					"dataset": {
 						"referenceName": "DS_AzureSql_metadat",
 						"type": "DatasetReference"
-					}
+					},
+					"firstRowOnly": false
 				}
 			}
 		],
