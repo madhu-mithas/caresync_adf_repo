@@ -123,8 +123,6 @@
 			{
 				"name": "landing to bronze",
 				"type": "DatabricksNotebook",
-				"state": "Inactive",
-				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "Ingesting source to landing",
@@ -166,8 +164,6 @@
 			{
 				"name": "bronze to silver",
 				"type": "DatabricksNotebook",
-				"state": "Inactive",
-				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "landing to bronze",
