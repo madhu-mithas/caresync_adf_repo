@@ -54,7 +54,7 @@
 					{
 						"activity": "checkimg the src system",
 						"dependencyConditions": [
-							"Skipped"
+							"Succeeded"
 						]
 					}
 				],
