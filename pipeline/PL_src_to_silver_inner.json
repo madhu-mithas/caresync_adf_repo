@@ -432,7 +432,8 @@
 												"folder": {
 													"value": "@activity('Read table details').output.firstRow.source_path",
 													"type": "Expression"
-												}
+												},
+												"container": "landing"
 											}
 										}
 									],
