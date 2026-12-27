@@ -52,7 +52,7 @@
 				"type": "DatabricksNotebook",
 				"dependsOn": [
 					{
-						"activity": "checkimg the src system",
+						"activity": "checking the src system",
 						"dependencyConditions": [
 							"Succeeded"
 						]
@@ -303,7 +303,7 @@
 				}
 			},
 			{
-				"name": "checkimg the src system",
+				"name": "checking the src system",
 				"type": "Switch",
 				"dependsOn": [
 					{
@@ -433,7 +433,7 @@
 													"value": "@activity('Read table details').output.firstRow.source_path",
 													"type": "Expression"
 												},
-												"container": "landing"
+												"container": "source"
 											}
 										}
 									],
