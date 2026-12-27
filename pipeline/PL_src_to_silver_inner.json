@@ -446,7 +446,7 @@
 													"value": "@concat(\n    activity('Read table details').output.firstRow.source_system,\n    '/',\n    activity('Read table details').output.firstRow.source_table_name,\n    '/',\n    variables('start time')\n\n)",
 													"type": "Expression"
 												},
-												"container": "landing"
+												"container": "landingnew"
 											}
 										}
 									]
