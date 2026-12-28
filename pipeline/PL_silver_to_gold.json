@@ -45,7 +45,7 @@
 				"userProperties": [],
 				"typeProperties": {
 					"items": {
-						"value": "@activity('read table list').output.firstRow.value",
+						"value": "@activity('read table list').output.value\n\n",
 						"type": "Expression"
 					},
 					"activities": [
